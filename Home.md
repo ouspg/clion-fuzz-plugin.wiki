@@ -8,3 +8,4 @@ More things to be implemented!
 - Tool window for running coverage!
 - make file support
 - Gradle support
+- Remote run support
